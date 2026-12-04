@@ -289,3 +289,13 @@ jobs:
         with:
           name: modmenu
           path: '**/*.zip'
+          
+          steps:
+      - name: Template
+      - uses: actions/setup-java@v4
+      - name: Licencas SDK          # <-- SUBSTITUI o passo existente
+      - name: Codigo                # (não mexe)
+      - name: Preparar build        # <-- NOVO, entra aqui
+      - name: ABI                   # (não mexe)
+      - name: Build                 # (não mexe)
+      - uses: actions/upload-artifact@v4
